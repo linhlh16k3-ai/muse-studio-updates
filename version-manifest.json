@@ -1,19 +1,19 @@
 {
-    "version":  "1.5.7",
-    "buildId":  "20261129-162443",
-    "title":  "Bản cập nhật v1.5.7 — Công Nghệ Nhảy Đa Luồng Vừa Nhanh Vừa Mượt (Symmetric Pose Anchor + Anti-Hitch 30FPS Xfade)",
-    "publishedAt":  "2026-11-29T09:24:43.591Z",
+    "version":  "1.5.8",
+    "buildId":  "20261129-164955",
+    "title":  "Bản cập nhật v1.5.8 — Ghép Bước Cuối Siêu Tốc 1.5s Không Nghẽn \u0026 Ẩn Hoàn Toàn Prompt Chạy Ngầm",
+    "publishedAt":  "2026-11-29T09:49:55.581Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Khóa tư thế hồi quy thông minh (Symmetric Pose Anchor): Các shot đầu và giữa tự động thu tay/hông về đúng tư thế đứng chính diện ban đầu ở phách cuối cùng thay vì dừng tạo dáng kết, chỉ riêng shot cuối mới tạo dáng kết thúc",
-                      "Tự động cắt bỏ 0.24 giây đứng yên đầu đoạn của Shot 2..N và hòa chuyển tiếp 0.16s mượt chuẩn 30FPS đúng điểm rơi nhịp nhạc",
-                      "Tích hợp song song bộ ghép MUSE AI và bộ ghép chống khựng 30FPS tức thì, cùng khung Preview gọn gàng"
+                      "Ẩn hoàn toàn nút xem Prompt chạy ngầm trên giao diện để bảo mật 100% câu lệnh gốc",
+                      "Tăng tốc Bước Cuối ghép nối các shot lên siêu tốc (chỉ ~1.5 giây ngay trên máy bằng bộ ghép Anti-Hitch 30FPS Xfade sau khi các shot hoàn tất, không bị nghẽn chờ upload ngược lên cloud)",
+                      "Khóa tư thế hồi quy thông minh (Symmetric Pose Anchor) và cách ly lỗi câu lệnh đầu trên muse2api"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.5.7/MUSE_Patch_v1.5.7.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/807813948",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.5.7",
-    "patchSizeBytes":  7374603
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.5.8/MUSE_Patch_v1.5.8.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/807879617",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.5.8",
+    "patchSizeBytes":  7373750
 }
