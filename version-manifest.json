@@ -1,8 +1,8 @@
 {
     "version":  "1.5.7",
-    "buildId":  "20261129-155245",
+    "buildId":  "20261129-162443",
     "title":  "Bản cập nhật v1.5.7 — Công Nghệ Nhảy Đa Luồng Vừa Nhanh Vừa Mượt (Symmetric Pose Anchor + Anti-Hitch 30FPS Xfade)",
-    "publishedAt":  "2026-11-29T08:52:45.194Z",
+    "publishedAt":  "2026-11-29T09:24:43.591Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
@@ -13,7 +13,7 @@
                   ],
     "includePrompts":  true,
     "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.5.7/MUSE_Patch_v1.5.7.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/807732545",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/807813948",
     "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.5.7",
-    "patchSizeBytes":  7374366
+    "patchSizeBytes":  7374603
 }
