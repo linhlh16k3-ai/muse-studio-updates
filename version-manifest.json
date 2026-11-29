@@ -1,19 +1,19 @@
 {
-    "version":  "1.5.5",
-    "buildId":  "20261129-150808",
-    "title":  "Bản cập nhật v1.5.5 — Ra Mắt Tab Làm Video Nhảy Theo Nhạc (TikTok Dance AI Đa Luồng)",
-    "publishedAt":  "2026-11-29T08:08:08.312Z",
+    "version":  "1.5.6",
+    "buildId":  "20261129-153127",
+    "title":  "Bản cập nhật v1.5.6 — Bước Cuối Đẩy MUSE Ghép Nối Các Shot Liền Mạch \u0026 Thu Gọn Khung Preview",
+    "publishedAt":  "2026-11-29T08:31:27.274Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Ra mắt tab mới \u0027Làm Video Nhảy Theo Nhạc (TikTok Dance AI)\u0027: Tải lên 1 ảnh nhân vật và 1 bài nhạc, tự động chạy ngầm Prompt vũ đạo TikTok thịnh hành giữ nguyên 100% khuôn mặt, trang phục và bối cảnh",
-                      "Tự động tách nhỏ bài nhạc dài hơn 10 giây thành các đoạn \u003c= 10s, đẩy song song đa luồng lên MUSE và tự động ghép lại chuẩn Full HD khớp nhạc gốc liên tục",
-                      "Hỗ trợ xem trực tiếp từng đoạn luồng và tải video hoàn chỉnh về máy qua hộp thoại chọn chỗ lưu (Save As)"
+                      "Bước cuối tự động đẩy 1 yêu cầu lên MUSE kèm toàn bộ các shot đã tạo (shot_1.mp4, shot_2.mp4...) và nhạc gốc để MUSE ghép nối liền mạch, không bị khựng nhịp giữa các shot",
+                      "Thu gọn khung xem trước (Preview) video nhảy về kích thước chuẩn gọn gàng bên cạnh nút Tải Video và nút Đẩy MUSE Ghép Lại Shot",
+                      "Tự động chuẩn hóa tên tệp tiếng Việt sang không dấu sạch sẽ (VD: Bai_nay_hay_qua_a)"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.5.5/MUSE_Patch_v1.5.5.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/807624224",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.5.5",
-    "patchSizeBytes":  7358966
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.5.6/MUSE_Patch_v1.5.6.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/807679539",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.5.6",
+    "patchSizeBytes":  7371047
 }
