@@ -1,19 +1,19 @@
 {
-    "version":  "1.5.4",
-    "buildId":  "20261127-131258",
-    "title":  "Bản cập nhật v1.5.4 — Tách Biệt Hoàn Toàn 2 Luồng Tải Video Gốc Trên Web \u0026 Video Đã Ghép Concat",
-    "publishedAt":  "2026-11-27T06:12:58.274Z",
+    "version":  "1.5.5",
+    "buildId":  "20261129-150808",
+    "title":  "Bản cập nhật v1.5.5 — Ra Mắt Tab Làm Video Nhảy Theo Nhạc (TikTok Dance AI Đa Luồng)",
+    "publishedAt":  "2026-11-29T08:08:08.312Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Tách biệt 100% 2 luồng tải: Luồng 1 (Kết Quả Video \u0026 Kho Video Đã Tạo) chỉ hiển thị và tải trực tiếp file video gốc nguyên bản từ trên web về (giữ nguyên 100% tên gốc và chất lượng gốc, không bị trộn video Concat vào danh sách)",
-                      "Luồng 2 (Concat Editor): Lưu và tải riêng trong thư mục concat-exports và mục Đã Xử Lý nội bộ của Concat Editor, tự động ghi đè (Replace) video xuất cùng tên dự án mà không ảnh hưởng tới video gốc trên web",
-                      "Xóa bộ lọc tự động (Vivid), chữ tự động và chuyển cảnh mờ dần mặc định; kết xuất FFmpeg giữ nguyên FPS gốc (24/30/60FPS) bằng libx264 High Profile"
+                      "Ra mắt tab mới \u0027Làm Video Nhảy Theo Nhạc (TikTok Dance AI)\u0027: Tải lên 1 ảnh nhân vật và 1 bài nhạc, tự động chạy ngầm Prompt vũ đạo TikTok thịnh hành giữ nguyên 100% khuôn mặt, trang phục và bối cảnh",
+                      "Tự động tách nhỏ bài nhạc dài hơn 10 giây thành các đoạn \u003c= 10s, đẩy song song đa luồng lên MUSE và tự động ghép lại chuẩn Full HD khớp nhạc gốc liên tục",
+                      "Hỗ trợ xem trực tiếp từng đoạn luồng và tải video hoàn chỉnh về máy qua hộp thoại chọn chỗ lưu (Save As)"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.5.4/MUSE_Patch_v1.5.4.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/799229219",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.5.4",
-    "patchSizeBytes":  7129809
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.5.5/MUSE_Patch_v1.5.5.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/807624224",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.5.5",
+    "patchSizeBytes":  7358966
 }
