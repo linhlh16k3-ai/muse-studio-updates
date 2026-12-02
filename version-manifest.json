@@ -1,19 +1,19 @@
 {
-    "version":  "1.5.9",
-    "buildId":  "20261130-103703",
-    "title":  "Bản cập nhật v1.5.9 — Nhận Diện Tức Thì Tài Khoản Giới Hạn Khu Vực \u0026 Đồng Bộ Proxy Auto-Login",
-    "publishedAt":  "2026-11-30T03:37:03.386Z",
+    "version":  "1.6.0",
+    "buildId":  "20261202-114308",
+    "title":  "Bản cập nhật v1.6.0 — Sửa Triệt Để Lỗi Đăng Nhập Tài Khoản MUSE 2 Xoay Vô Tận \u0026 Hỗ Trợ Google OAuth",
+    "publishedAt":  "2026-12-02T04:43:08.205Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Tự động nhận diện câu báo giới hạn khu vực cố định (\u0027video generation không khả dụng cho tài khoản ở khu vực của mình / giới hạn cố định\u0027) để ngắt ngay trong 1 giây và chuyển sang tài khoản khỏe khác trong Pool",
-                      "Đồng bộ cấu hình MUSE2API_BROWSER_PROXY cho cả cửa sổ Chrome Đăng nhập tự động (auto-login) và trình duyệt Chromium chạy ngầm",
-                      "Giữ nguyên tốc độ khởi tạo đa luồng và ghép Bước Cuối 1.5s"
+                      "Sửa triệt để lỗi cửa sổ đăng nhập Tài khoản MUSE 2 bị từ chối phiên ngầm (HTTP 403) và xoay vô tận trong Electron \u0026 Desktop",
+                      "Hỗ trợ tự động nhận diện cả đăng nhập MUSE bằng Google OAuth lẫn Email/OTP ngay khi vào màn hình chat",
+                      "Chuyển đổi siêu tốc 0ms giữa kênh MUSE 1 và MUSE 2 (fastSwitch) và tự động dừng trạng thái xoay khi đóng cửa sổ đăng nhập"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.5.9/MUSE_Patch_v1.5.9.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/810963481",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.5.9",
-    "patchSizeBytes":  7379983
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.6.0/MUSE_Patch_v1.6.0.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/820641776",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.6.0",
+    "patchSizeBytes":  7642732
 }
