@@ -1,8 +1,8 @@
 {
     "version":  "1.6.0",
-    "buildId":  "20261202-114308",
+    "buildId":  "20261202-114759",
     "title":  "Bản cập nhật v1.6.0 — Sửa Triệt Để Lỗi Đăng Nhập Tài Khoản MUSE 2 Xoay Vô Tận \u0026 Hỗ Trợ Google OAuth",
-    "publishedAt":  "2026-12-02T04:43:08.205Z",
+    "publishedAt":  "2026-12-02T04:47:59.021Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
@@ -13,7 +13,7 @@
                   ],
     "includePrompts":  true,
     "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.6.0/MUSE_Patch_v1.6.0.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/820641776",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/820655301",
     "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.6.0",
-    "patchSizeBytes":  7642732
+    "patchSizeBytes":  7642855
 }
