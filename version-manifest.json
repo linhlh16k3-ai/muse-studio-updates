@@ -1,19 +1,19 @@
 {
-    "version":  "1.6.2",
-    "buildId":  "20261202-133718",
-    "title":  "Bản cập nhật v1.6.2 — Sửa Triệt Để Lỗi Ngắt Kết Nối \u0026 Đổi Tài Khoản Bị Nhảy Lại Tài Khoản Cũ",
-    "publishedAt":  "2026-12-02T06:37:18.258Z",
+    "version":  "1.6.3",
+    "buildId":  "20261202-145113",
+    "title":  "Bản cập nhật v1.6.3 — Hỗ Trợ Trực Tiếp Gemini Veo API Key (AIzaSy...) \u0026 Cập Nhật Cổng Google Flow Mới",
+    "publishedAt":  "2026-12-02T07:51:13.415Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Xóa sạch toàn bộ Cookie, Google SSO, LocalStorage và Cache của phân vùng Electron (persist:muse_login_*) cũng như thư mục Chrome Profile ngay khi bấm Ngắt kết nối MUSE hoặc Google",
-                      "Tự động ép chế độ đăng nhập sạch 100% mỗi khi tài khoản đang ở trạng thái Chưa kết nối / Hết hạn để không bao giờ tự động nhảy lại vào tài khoản cũ",
-                      "Bổ sung cơ chế evict_account trong muse2api tự động đóng và hủy BrowserContext của tài khoản cũ ngay khi đăng xuất hoặc ghi đè tài khoản mới"
+                      "Hỗ trợ chính thức khóa Google Gemini / AI Studio API Key (AIzaSy...) cho Veo 3.1, Veo 3 và Veo 2 qua chuẩn bất đồng bộ :predictLongRunning — không bao giờ hết hạn hay văng tài khoản và chạy thẳng không cần VPN",
+                      "Tự động chuyển sang chuẩn Gemini Veo mới khi cổng cũ /v1:runVideoFx của Google Labs trả về HTTP 404 và tách riêng miền Cookie flow.google.com để không bị ghi đè bởi accounts.google.com",
+                      "Cập nhật giao diện Kết nối Google kèm nút lấy mã AIzaSy... 1 chạm trực tiếp từ Google AI Studio"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.6.2/MUSE_Patch_v1.6.2.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/820967126",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.6.2",
-    "patchSizeBytes":  7658898
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.6.3/MUSE_Patch_v1.6.3.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/821202185",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.6.3",
+    "patchSizeBytes":  7685977
 }
