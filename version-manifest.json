@@ -1,19 +1,19 @@
 {
-    "version":  "1.6.1",
-    "buildId":  "20261202-121309",
-    "title":  "Bản cập nhật v1.6.1 — Khóa Rò Rỉ IP/WebRTC Tài Khoản MUSE \u0026 Chống Tự Văng Phiên Google Vids/Veo",
-    "publishedAt":  "2026-12-02T05:13:09.631Z",
+    "version":  "1.6.2",
+    "buildId":  "20261202-133718",
+    "title":  "Bản cập nhật v1.6.2 — Sửa Triệt Để Lỗi Ngắt Kết Nối \u0026 Đổi Tài Khoản Bị Nhảy Lại Tài Khoản Cũ",
+    "publishedAt":  "2026-12-02T06:37:18.258Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Khóa rò rỉ IP thật qua WebRTC UDP (disable_non_proxied_udp), đồng bộ Proxy tải media ngầm và tách sạch toàn bộ kho dữ liệu trình duyệt giữa Tài khoản MUSE 1 và MUSE 2",
-                      "Loại bỏ việc gửi cookie placeholder giả (hatch_gw=1 / oauth_session) lên muse.ai gây cảnh báo phiên bất thường",
-                      "Sửa triệt để lỗi tạo video bằng Google Vids / Google Veo làm tài khoản Google bị văng ra trạng thái Hết hạn (giữ nguyên Connected khi thiếu scope HTTP 403 hoặc kết nối bằng Cookie, chuẩn hóa payload VIDEO_FX và tự động bắt ya29... cho cả lệnh Copy as cURL Windows)"
+                      "Xóa sạch toàn bộ Cookie, Google SSO, LocalStorage và Cache của phân vùng Electron (persist:muse_login_*) cũng như thư mục Chrome Profile ngay khi bấm Ngắt kết nối MUSE hoặc Google",
+                      "Tự động ép chế độ đăng nhập sạch 100% mỗi khi tài khoản đang ở trạng thái Chưa kết nối / Hết hạn để không bao giờ tự động nhảy lại vào tài khoản cũ",
+                      "Bổ sung cơ chế evict_account trong muse2api tự động đóng và hủy BrowserContext của tài khoản cũ ngay khi đăng xuất hoặc ghi đè tài khoản mới"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.6.1/MUSE_Patch_v1.6.1.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/820724330",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.6.1",
-    "patchSizeBytes":  7658420
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.6.2/MUSE_Patch_v1.6.2.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/820967126",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.6.2",
+    "patchSizeBytes":  7658898
 }
