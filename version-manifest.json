@@ -1,19 +1,19 @@
 {
-    "version":  "1.6.3",
-    "buildId":  "20261202-145113",
-    "title":  "Bản cập nhật v1.6.3 — Hỗ Trợ Trực Tiếp Gemini Veo API Key (AIzaSy...) \u0026 Cập Nhật Cổng Google Flow Mới",
-    "publishedAt":  "2026-12-02T07:51:13.415Z",
+    "version":  "1.7.0",
+    "buildId":  "20261203-090752",
+    "title":  "Bản cập nhật v1.7.0 — Chạy Song Song MUSE API Key (100 Luồng), Đăng Nhập Đa Tài Khoản \u0026 Bộ Đếm Quota Trực Tiếp",
+    "publishedAt":  "2026-12-03T02:07:52.851Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Hỗ trợ chính thức khóa Google Gemini / AI Studio API Key (AIzaSy...) cho Veo 3.1, Veo 3 và Veo 2 qua chuẩn bất đồng bộ :predictLongRunning — không bao giờ hết hạn hay văng tài khoản và chạy thẳng không cần VPN",
-                      "Tự động chuyển sang chuẩn Gemini Veo mới khi cổng cũ /v1:runVideoFx của Google Labs trả về HTTP 404 và tách riêng miền Cookie flow.google.com để không bị ghi đè bởi accounts.google.com",
-                      "Cập nhật giao diện Kết nối Google kèm nút lấy mã AIzaSy... 1 chạm trực tiếp từ Google AI Studio"
+                      "Tích hợp chế độ gọi MUSE API Key (sk-muse-...) song song hoàn toàn với chế độ Đăng nhập Tài khoản (không ghi đè hay làm mất phiên nhau) và mở khóa tối đa 100 luồng tạo video đồng thời",
+                      "Nâng cấp Dàn Tài Khoản MUSE Đăng Nhập (Multi-Account Pool): cho phép đăng nhập không giới hạn nhiều tài khoản MUSE độc lập, tự động chia tải luân phiên và tự chuyển tài khoản khi hết lượt",
+                      "Bổ sung Bộ đếm Quota trực tiếp ngay trên thanh Header \u0026 bảng Kết nối: hiển thị số dư Token còn lại + số video 5s/10s còn tạo được khi gọi API Key, và Quota còn lại / số video đã tạo của từng tài khoản MUSE"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.6.3/MUSE_Patch_v1.6.3.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/821202185",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.6.3",
-    "patchSizeBytes":  7685977
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.7.0/MUSE_Patch_v1.7.0.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/825073529",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.7.0",
+    "patchSizeBytes":  7825950
 }
