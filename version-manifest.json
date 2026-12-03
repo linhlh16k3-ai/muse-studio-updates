@@ -1,19 +1,18 @@
 {
-    "version":  "1.7.1",
-    "buildId":  "20261203-092818",
-    "title":  "Bản cập nhật v1.7.1 — Tích Hợp Ô Nhập Nhanh MUSE API Key (100 Luồng) \u0026 Bộ Đếm Quota Ngay Trên Thanh Header",
-    "publishedAt":  "2026-12-03T02:28:18.721Z",
+    "version":  "1.7.2",
+    "buildId":  "20261203-102655",
+    "title":  "Bản cập nhật v1.7.2 — Tối Giản Giao Diện Nhập Nhanh MUSE API Key (100 Luồng)",
+    "publishedAt":  "2026-12-03T03:26:55.799Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Đặt trực tiếp cụm Nhập nhanh MUSE API Key (sk-muse-...) \u0026 Popover theo dõi Quota ngay trên thanh Header cạnh nút CapCut PC và nút Tài khoản MUSE",
-                      "Tách riêng hiển thị song song 3 cụm trên Header: CapCut PC | API Key (Còn X B • 100 luồng) | Đã kết nối N TK MUSE (~M lượt)",
-                      "Hỗ trợ dán mã sk-muse-..., chuyển đổi chế độ 1 chạm (API 100 luồng / Song song cả 2 / Dùng TK đăng nhập) và xem số video 5s/10s còn lại ngay từ menu thả xuống trên Header"
+                      "Lược bỏ dòng hiển thị Base URL trong bảng Nhập nhanh API Key và Trung tâm Kết nối để giao diện gọn sạch, trực quan cho người dùng",
+                      "Duy trì kết nối ngầm tốc độ cao 100 luồng cùng bộ đếm Quota trực tiếp cho MUSE API Key và dàn Tài khoản MUSE đăng nhập"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.7.1/MUSE_Patch_v1.7.1.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/825133938",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.7.1",
-    "patchSizeBytes":  7833779
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.7.2/MUSE_Patch_v1.7.2.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/825326737",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.7.2",
+    "patchSizeBytes":  7832695
 }
