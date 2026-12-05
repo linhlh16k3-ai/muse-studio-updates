@@ -1,19 +1,19 @@
 {
-    "version":  "1.7.3",
-    "buildId":  "20261203-110323",
-    "title":  "Bản cập nhật v1.7.3 — Hoàn Thiện Giao Diện Gọn Sạch \u0026 Đồng Bộ API Key Toàn Diện",
-    "publishedAt":  "2026-12-03T04:03:23.194Z",
+    "version":  "1.7.4",
+    "buildId":  "20261205-145759",
+    "title":  "Bản cập nhật v1.7.4 — Chống Tràn RAM (Page Unresponsive) \u0026 Thêm Nút Tạo Lại Trong Kho Video",
+    "publishedAt":  "2026-12-05T07:57:59.875Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Gỡ bỏ thanh chuyển chế độ dư thừa trên đầu trang và ẩn tuyệt đối thông tin máy chủ API nội bộ khỏi giao diện người dùng",
-                      "Tối ưu hóa toàn diện khả năng gọi MUSE API Key (100 luồng) trên tất cả tính năng: Tạo Video Đơn, Tạo Lại, Hàng Loạt Ma Trận/Excel, Làm Video Nhảy Theo Nhạc và Trợ Lý AI Vision",
-                      "Tự động nén ảnh 4K dung lượng lớn sang JPEG sắc nét và khử trùng lặp dữ liệu Base64 giúp gửi lệnh tạo video nhanh gấp 3 lần, không bao giờ lỗi quá tải"
+                      "Triệt tiêu hoàn toàn lỗi Page Unresponsive khi lưu hàng trăm hoặc hàng nghìn video và dùng ảnh 4K nặng nhờ bộ phát SmartVideoPreview, bộ đệm ảnh thu nhỏ siêu nhẹ và phân trang thông minh",
+                      "Thêm nút Tạo lại, Sửa lệnh (đổi Prompt, thời lượng 5s/10s, khung hình) và Tạo lại hàng loạt các video đã chọn ngay trong Kho Video Đã Tạo kèm thanh tiến độ trực tiếp",
+                      "Tối ưu hóa vòng lặp cập nhật tiến độ 100 luồng không vẽ lại các thẻ video cũ đã hoàn tất, giúp máy cấu hình thấp hay RAM 8GB vẫn chạy mượt 60 FPS"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.7.3/MUSE_Patch_v1.7.3.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/825433685",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.7.3",
-    "patchSizeBytes":  7838289
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.7.4/MUSE_Patch_v1.7.4.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/835795235",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.7.4",
+    "patchSizeBytes":  7855919
 }
