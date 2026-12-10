@@ -1,19 +1,19 @@
 {
-    "version":  "1.7.4",
-    "buildId":  "20261205-145759",
-    "title":  "Bản cập nhật v1.7.4 — Chống Tràn RAM (Page Unresponsive) \u0026 Thêm Nút Tạo Lại Trong Kho Video",
-    "publishedAt":  "2026-12-05T07:57:59.875Z",
+    "version":  "1.7.5",
+    "buildId":  "20261210-110018",
+    "title":  "Bản cập nhật v1.7.5 — Đăng Nhập MUSE Bằng OTP Tức Thì (Mail | Link OTP), Bọc Chống Quét Tự Động \u0026 10 Luồng Không Giới Hạn",
+    "publishedAt":  "2026-12-10T04:00:18.009Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Triệt tiêu hoàn toàn lỗi Page Unresponsive khi lưu hàng trăm hoặc hàng nghìn video và dùng ảnh 4K nặng nhờ bộ phát SmartVideoPreview, bộ đệm ảnh thu nhỏ siêu nhẹ và phân trang thông minh",
-                      "Thêm nút Tạo lại, Sửa lệnh (đổi Prompt, thời lượng 5s/10s, khung hình) và Tạo lại hàng loạt các video đã chọn ngay trong Kho Video Đã Tạo kèm thanh tiến độ trực tiếp",
-                      "Tối ưu hóa vòng lặp cập nhật tiến độ 100 luồng không vẽ lại các thẻ video cũ đã hoàn tất, giúp máy cấu hình thấp hay RAM 8GB vẫn chạy mượt 60 FPS"
+                      "Thêm phương thức Đăng nhập MUSE siêu tốc bằng OTP (~6 giây/tài khoản) với 2 chế độ tiện lợi: Nhập 1 Email (OTP) chính chủ và Nhập nhanh hàng loạt (Mail | Link OTP hoặc tải file .txt) tự động lấy mã xác thực",
+                      "Tích hợp lớp bọc mạng chống quét tự động (Anti-Scan Shield) đồng bộ 100% phiên đăng nhập và luồng tạo video ngầm — người dùng không cần đăng nhập hay cài đặt thêm bất kỳ công cụ phụ nào",
+                      "Nâng công suất mặc định lên 10 Luồng 10 Tab song song trên mỗi tài khoản MUSE, gỡ bỏ hoàn toàn giới hạn 20 lượt/ngày (hiển thị Không giới hạn 1B) và thêm nút OTP lại ngay trên từng tài khoản"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.7.4/MUSE_Patch_v1.7.4.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/835795235",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.7.4",
-    "patchSizeBytes":  7855919
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.7.5/MUSE_Patch_v1.7.5.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/858571983",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.7.5",
+    "patchSizeBytes":  8014965
 }
