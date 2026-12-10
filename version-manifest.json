@@ -1,19 +1,19 @@
 {
-    "version":  "1.7.5",
-    "buildId":  "20261210-110018",
-    "title":  "Bản cập nhật v1.7.5 — Đăng Nhập MUSE Bằng OTP Tức Thì (Mail | Link OTP), Bọc Chống Quét Tự Động \u0026 10 Luồng Không Giới Hạn",
-    "publishedAt":  "2026-12-10T04:00:18.009Z",
+    "version":  "1.7.6",
+    "buildId":  "20261210-171320",
+    "title":  "Bản cập nhật v1.7.6 — Ra Mắt Workflow Node AI (Kéo Thả \u0026 Nối Dây Tạo Ảnh, MUSE Viết Prompt \u0026 Tạo Video Mượt Mà)",
+    "publishedAt":  "2026-12-10T10:13:20.655Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Thêm phương thức Đăng nhập MUSE siêu tốc bằng OTP (~6 giây/tài khoản) với 2 chế độ tiện lợi: Nhập 1 Email (OTP) chính chủ và Nhập nhanh hàng loạt (Mail | Link OTP hoặc tải file .txt) tự động lấy mã xác thực",
-                      "Tích hợp lớp bọc mạng chống quét tự động (Anti-Scan Shield) đồng bộ 100% phiên đăng nhập và luồng tạo video ngầm — người dùng không cần đăng nhập hay cài đặt thêm bất kỳ công cụ phụ nào",
-                      "Nâng công suất mặc định lên 10 Luồng 10 Tab song song trên mỗi tài khoản MUSE, gỡ bỏ hoàn toàn giới hạn 20 lượt/ngày (hiển thị Không giới hạn 1B) và thêm nút OTP lại ngay trên từng tài khoản"
+                      "Ra mắt không gian làm việc Workflow Node AI chuẩn ComfyUI tối giản: kéo dây nối trực quan giữa 3 khung Ảnh • Text (Prompt) • Video để tạo ảnh AI, dùng MUSE phân tích ảnh/viết Prompt tự động, tạo Video AI và ghép nối nhiều Video",
+                      "Tích hợp trình viết \u0026 phân tích Prompt trực tiếp qua MUSE (muse-chat) cho cả chế độ Tài khoản MUSE 10 Tab lẫn MUSE API Key 100 luồng — chạy ngầm bền vững kể cả khi chuyển sang tab khác",
+                      "Thêm thanh đặt/sửa tên Workflow trước khi lưu, ngăn danh sách Workflow đã lưu ở góc phải (hỗ trợ mở nhanh, đổi tên, lưu bản riêng, nhân bản, xóa) và giữ nguyên 100% toàn bộ tính năng cũ"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.7.5/MUSE_Patch_v1.7.5.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/858571983",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.7.5",
-    "patchSizeBytes":  8014965
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.7.6/MUSE_Patch_v1.7.6.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/859790843",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.7.6",
+    "patchSizeBytes":  8573182
 }
