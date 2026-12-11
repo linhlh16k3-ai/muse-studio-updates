@@ -1,20 +1,20 @@
 {
-    "version":  "1.7.8",
-    "buildId":  "20261211-094227",
-    "title":  "Bản cập nhật v1.7.8 — Lưu Sẵn Mặc Định \"workflow mẫu\" Trong Danh Sách Workflow \u0026 Trọn Bộ Nâng Cấp Workflow Group • Dây Saber • Node Tệp • Tag @Node",
-    "publishedAt":  "2026-12-11T02:42:27.134Z",
+    "version":  "1.7.9",
+    "buildId":  "20261211-100055",
+    "title":  "Bản cập nhật v1.7.9 — Khắc Phục Lỗi HTTP 404 Khi Tạo Ảnh Đa Tham Chiếu Qua MUSE API Key (/images/tasks) \u0026 Lưu Sẵn Mặc Định \"workflow mẫu\"",
+    "publishedAt":  "2026-12-11T03:00:55.470Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
+                      "Sửa triệt để lỗi \"Không tìm thấy tiến trình tạo ảnh trên máy chủ MUSE API (HTTP 404)\" khi chạy tạo ảnh / phối đồ đa tham chiếu bằng MUSE API Key (sk-muse-...): đồng bộ chuẩn giao thức bất đồng bộ POST /images/tasks và kiểm tra tiến độ qua GET /images/tasks/{id} (tự động dự phòng POST /images/generations đồng bộ)",
                       "Tự động tạo và lưu sẵn mặc định quy trình \"workflow mẫu\" (6-Node Phối Trang Phục + Người Mẫu bằng @Tag ➔ Ảnh Mặc Đồ ➔ Video Kết Quả) ngay trong danh sách Workflow đã lưu cho mọi tài khoản và máy cài mới",
-                      "Khắc phục triệt để lỗi tạo ảnh đa tham chiếu (2–4 ảnh + Prompt) quay tới 84% rồi thất bại \u0026 tương thích trình phát Lazy-Video mới của Meta muse.ai (data-hatch-video-wrapper), kèm dự phòng tự động sang Pool Tài khoản MUSE khi Sub-Key API thiếu quyền image/chat",
-                      "Sửa tận gốc lỗi lệch môi trường khi cập nhật OTA trên máy người dùng: chuẩn hóa Hot-Restart (runtime Node, dọn sạch cổng ngầm 18610/19210/19211, tự gỡ cờ proxy=none cũ và xóa cache Electron trước khi nạp giao diện mới)",
-                      "Nâng cấp giao diện \u0026 logic Workflow Node AI: chuột trái kéo khoanh vùng tạo Vách Ngăn Group (có nút ▶ Chạy cụm riêng), chuột phải kéo bảng \u0026 lăn chuột zoom, hiệu ứng xung ánh sáng Saber trên dây nối, click đổi tên Node trực tiếp, thêm Node thứ 4 [Tệp / Media], gõ @ gắn thẻ Node trong Prompt và chạy tuần tự theo nhánh phụ thuộc"
+                      "Tương thích giao diện trình phát Lazy-Video mới của Meta muse.ai (data-hatch-video-wrapper) và tách dấu thumbnail ảnh đầu vào khỏi ảnh AI xuất ra (khắc phục lỗi xoay 84% ở chế độ Tài khoản MUSE)",
+                      "Nâng cấp toàn diện Workflow Node AI: chuột trái kéo khoanh vùng tạo Vách Ngăn Group (có nút ▶ Chạy cụm), chuột phải kéo bảng \u0026 lăn chuột zoom, hiệu ứng xung ánh sáng Saber trên dây nối, click đổi tên Node trực tiếp, thêm Node thứ 4 [Tệp / Media] và gõ @ gắn thẻ Node trong Prompt"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.7.8/MUSE_Patch_v1.7.8.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/863388541",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.7.8",
-    "patchSizeBytes":  8609529
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.7.9/MUSE_Patch_v1.7.9.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/863445473",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.7.9",
+    "patchSizeBytes":  8610843
 }
