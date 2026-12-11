@@ -1,19 +1,19 @@
 {
-    "version":  "1.8.0",
-    "buildId":  "20261211-101228",
-    "title":  "Bản cập nhật v1.8.0 — Tăng Tốc Xử Lý Tạo Ảnh \u0026 Video (Loại Bỏ Lỗi Gộp Trùng Ảnh Tham Chiếu, Nén Tải Lên 1280px Siêu Tốc \u0026 Giảm 70% Độ Trễ Polling)",
-    "publishedAt":  "2026-12-11T03:12:28.930Z",
+    "version":  "1.8.1",
+    "buildId":  "20261211-103924",
+    "title":  "Bản cập nhật v1.8.1 — Nâng Cấp Trình Cập Nhật OTA (Hiển Thị Thanh % Dung Lượng Tải Trực Tiếp, Tải Thẳng CDN Nhanh Hơn \u0026 Gói Bản Vá Nhẹ Hơn 30%)",
+    "publishedAt":  "2026-12-11T03:39:24.582Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Tăng tốc mạnh thời gian tạo Ảnh \u0026 Video qua MUSE API Key: loại bỏ lỗi gửi đồng thời cả trường reference_images lẫn image khiến máy chủ gộp trùng 2 ảnh thành 4 ảnh đính kèm (tiết kiệm 20–35 giây mỗi lượt tạo ảnh đa tham chiếu)",
-                      "Tối ưu nén ảnh tham chiếu thông minh (1280px JPEG ~160KB cho mọi ảnh \u003e450KB, tích hợp dự phòng .NET gốc của Windows khi máy chưa cài FFmpeg và cache SHA-1 LRU 0ms cho các lần chạy sau — giảm dung lượng tải lên 15–40 lần)",
-                      "Giảm 70% độ trễ chờ kết quả (Video poll tối đa 2.5s thay vì 8.0s, Image poll 1.2s, UI poll 0.65s) và khôi phục chạy song song đa luồng cho các Node độc lập trong cùng tầng Wave trong khi vẫn giữ chờ tuần tự nghiêm ngặt giữa các tầng phụ thuộc"
+                      "Nâng cấp trình cập nhật OTA trực tuyến: tải trực tiếp qua GitHub Fastly CDN (không bị giới hạn 60 lượt/giờ của GitHub API), hiển thị thanh tiến trình % và số MB tải về theo thời gian thực, tự động làm mới trang mượt mà sau khi máy chủ Hot-Restart",
+                      "Tối ưu kích thước gói bản vá OTA nhẹ hơn ~30% (loại bỏ 47MB dữ liệu trace .nft.json/.map dư thừa khi giải nén), giúp quá trình tải và cài đặt bản cập nhật nhanh hơn rõ rệt",
+                      "Bao gồm trọn bộ tối ưu tốc độ tạo Ảnh \u0026 Video của v1.8.0 (loại bỏ gộp trùng ảnh tham chiếu, nén ảnh 1280px siêu tốc + cache 0ms, giảm 70% độ trễ polling và lưu sẵn mặc định \"workflow mẫu\")"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.8.0/MUSE_Patch_v1.8.0.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/863482967",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.8.0",
-    "patchSizeBytes":  8612210
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.8.1/MUSE_Patch_v1.8.1.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/863567057",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.8.1",
+    "patchSizeBytes":  6166965
 }
