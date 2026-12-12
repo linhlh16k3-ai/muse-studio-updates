@@ -1,19 +1,19 @@
 {
-    "version":  "1.8.1",
-    "buildId":  "20261211-103924",
-    "title":  "Bản cập nhật v1.8.1 — Nâng Cấp Trình Cập Nhật OTA (Hiển Thị Thanh % Dung Lượng Tải Trực Tiếp, Tải Thẳng CDN Nhanh Hơn \u0026 Gói Bản Vá Nhẹ Hơn 30%)",
-    "publishedAt":  "2026-12-11T03:39:24.582Z",
+    "version":  "1.8.2",
+    "buildId":  "20261212-082331",
+    "title":  "Bản cập nhật v1.8.2 — Tự Động Xuất Ảnh AI Chuẩn .PNG Sắc Nét (Không Còn File .WebP) \u0026 Tối Ưu Tải Về",
+    "publishedAt":  "2026-12-12T01:23:31.504Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Nâng cấp trình cập nhật OTA trực tuyến: tải trực tiếp qua GitHub Fastly CDN (không bị giới hạn 60 lượt/giờ của GitHub API), hiển thị thanh tiến trình % và số MB tải về theo thời gian thực, tự động làm mới trang mượt mà sau khi máy chủ Hot-Restart",
-                      "Tối ưu kích thước gói bản vá OTA nhẹ hơn ~30% (loại bỏ 47MB dữ liệu trace .nft.json/.map dư thừa khi giải nén), giúp quá trình tải và cài đặt bản cập nhật nhanh hơn rõ rệt",
-                      "Bao gồm trọn bộ tối ưu tốc độ tạo Ảnh \u0026 Video của v1.8.0 (loại bỏ gộp trùng ảnh tham chiếu, nén ảnh 1280px siêu tốc + cache 0ms, giảm 70% độ trễ polling và lưu sẵn mặc định \"workflow mẫu\")"
+                      "Tự động chuyển đổi toàn bộ ảnh AI tạo ra từ MUSE (cả chế độ MUSE API Key lẫn Tài khoản MUSE 10 Tab) từ định dạng .webp sang chuẩn .png sắc nét nguyên bản (tương thích 100% Photoshop, CapCut, Canva, Windows Photos, TikTok...)",
+                      "Nâng cấp API tải ảnh (?download=1): tự động chuyển đổi trực tiếp sang .png ngay khi người dùng bấm Tải xuống đối với cả những ảnh .webp cũ đã tạo từ phiên bản trước",
+                      "Tối ưu đường dẫn nhận diện FFmpeg tích hợp sẵn (runtime/ffmpeg/ffmpeg.exe) giúp chuyển đổi định dạng và nén ảnh tải lên siêu tốc trên mọi máy người dùng kể cả chưa cài FFmpeg ngoài"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.8.1/MUSE_Patch_v1.8.1.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/863567057",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.8.1",
-    "patchSizeBytes":  6166965
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.8.2/MUSE_Patch_v1.8.2.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/868073059",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.8.2",
+    "patchSizeBytes":  6173289
 }
