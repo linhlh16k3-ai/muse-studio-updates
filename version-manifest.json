@@ -1,19 +1,19 @@
 {
-    "version":  "1.8.2",
-    "buildId":  "20261212-082331",
-    "title":  "Bản cập nhật v1.8.2 — Tự Động Xuất Ảnh AI Chuẩn .PNG Sắc Nét (Không Còn File .WebP) \u0026 Tối Ưu Tải Về",
-    "publishedAt":  "2026-12-12T01:23:31.504Z",
+    "version":  "1.8.3",
+    "buildId":  "20261212-120826",
+    "title":  "Bản cập nhật v1.8.3 — Nhập Video Trực Tiếp Vào Node Video \u0026 Ghép Nối 2+ Video MP4 Bằng FFmpeg Trong Workflow",
+    "publishedAt":  "2026-12-12T05:08:26.053Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Tự động chuyển đổi toàn bộ ảnh AI tạo ra từ MUSE (cả chế độ MUSE API Key lẫn Tài khoản MUSE 10 Tab) từ định dạng .webp sang chuẩn .png sắc nét nguyên bản (tương thích 100% Photoshop, CapCut, Canva, Windows Photos, TikTok...)",
-                      "Nâng cấp API tải ảnh (?download=1): tự động chuyển đổi trực tiếp sang .png ngay khi người dùng bấm Tải xuống đối với cả những ảnh .webp cũ đã tạo từ phiên bản trước",
-                      "Tối ưu đường dẫn nhận diện FFmpeg tích hợp sẵn (runtime/ffmpeg/ffmpeg.exe) giúp chuyển đổi định dạng và nén ảnh tải lên siêu tốc trên mọi máy người dùng kể cả chưa cài FFmpeg ngoài"
+                      "Sửa triệt để lỗi nhập Video từ máy tính vào Node Video (nút +, kéo thả vào khung Video hoặc thả thẳng lên Canvas): chuyển sang upload FormData chuẩn, tự nhận diện thời lượng thật \u0026 tỷ lệ khung hình, hỗ trợ đầy đủ .mp4 / .mov / .webm / .mkv / .m4v và không ghi đè video trùng tên",
+                      "Sửa triệt để lỗi ghép nối 2+ Video trong Workflow (API /api/videos/render-concat nay hỗ trợ đầy đủ JSON \u0026 FormData từ Workflow): hỗ trợ cả kiểu nối 3 Node (Video 1 + Video 2 -\u003e Video 3) lẫn nối thẳng 2 Node (Video 1 -\u003e Video 2 có sẵn), giữ nguyên 100% độ dài gốc từng clip và hỗ trợ trộn nhạc nền MP3/WAV từ Node Tệp/Media",
+                      "Cải thiện giao diện Node Video: hiện nút Tải video từ máy ngay cả khi đã nối dây, nút Thay video nhanh (+) khi di chuột vào video và trạng thái hiển thị chính xác khi đang nhập/ghép video"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.8.2/MUSE_Patch_v1.8.2.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/868073059",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.8.2",
-    "patchSizeBytes":  6173289
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.8.3/MUSE_Patch_v1.8.3.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/868686222",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.8.3",
+    "patchSizeBytes":  6178567
 }
