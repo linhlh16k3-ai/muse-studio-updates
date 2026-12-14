@@ -1,19 +1,19 @@
 {
-    "version":  "1.8.3",
-    "buildId":  "20261212-120826",
-    "title":  "Bản cập nhật v1.8.3 — Nhập Video Trực Tiếp Vào Node Video \u0026 Ghép Nối 2+ Video MP4 Bằng FFmpeg Trong Workflow",
-    "publishedAt":  "2026-12-12T05:08:26.053Z",
+    "version":  "1.8.4",
+    "buildId":  "20261214-091109",
+    "title":  "Bản cập nhật v1.8.4 — Cố Định Thanh Menu Khi Cuộn, Mũi Tên Thu Gọn Dạng Icon \u0026 Căn Phẳng Tuyệt Đối Tab Tạo Video Đơn",
+    "publishedAt":  "2026-12-14T02:11:09.249Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Sửa triệt để lỗi nhập Video từ máy tính vào Node Video (nút +, kéo thả vào khung Video hoặc thả thẳng lên Canvas): chuyển sang upload FormData chuẩn, tự nhận diện thời lượng thật \u0026 tỷ lệ khung hình, hỗ trợ đầy đủ .mp4 / .mov / .webm / .mkv / .m4v và không ghi đè video trùng tên",
-                      "Sửa triệt để lỗi ghép nối 2+ Video trong Workflow (API /api/videos/render-concat nay hỗ trợ đầy đủ JSON \u0026 FormData từ Workflow): hỗ trợ cả kiểu nối 3 Node (Video 1 + Video 2 -\u003e Video 3) lẫn nối thẳng 2 Node (Video 1 -\u003e Video 2 có sẵn), giữ nguyên 100% độ dài gốc từng clip và hỗ trợ trộn nhạc nền MP3/WAV từ Node Tệp/Media",
-                      "Cải thiện giao diện Node Video: hiện nút Tải video từ máy ngay cả khi đã nối dây, nút Thay video nhanh (+) khi di chuột vào video và trạng thái hiển thị chính xác khi đang nhập/ghép video"
+                      "Cố định 100% thanh Menu bên trái và thanh Topbar khi cuộn trang sâu (Kho Video, Hàng Loạt, Tạo Video Đơn...) — chỉ vùng nội dung bên phải cuộn độc lập",
+                      "Thêm nút mũi tên (\u003c / \u003e) trên cạnh phải thanh Menu để thu gọn Menu về dạng Icon siêu gọn giúp mở rộng tối đa không gian làm việc (tự động thu gọn đồng bộ nút Tài khoản góc dưới trái và ghi nhớ trạng thái)",
+                      "Căn chỉnh chuẩn OCD tab Tạo Video Đơn: hai cột Trái và Phải luôn có đáy bằng nhau chính xác từng pixel, hàng nút Tỷ lệ khung hình / Thời lượng / Số lượng thẳng hàng không rớt dòng, và sửa triệt để lỗi ảnh poster vỡ trên thẻ video"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.8.3/MUSE_Patch_v1.8.3.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/868686222",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.8.3",
-    "patchSizeBytes":  6178567
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.8.4/MUSE_Patch_v1.8.4.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/877383936",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.8.4",
+    "patchSizeBytes":  6181388
 }
