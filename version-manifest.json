@@ -1,19 +1,18 @@
 {
-    "version":  "1.8.4",
-    "buildId":  "20261214-091109",
-    "title":  "Bản cập nhật v1.8.4 — Cố Định Thanh Menu Khi Cuộn, Mũi Tên Thu Gọn Dạng Icon \u0026 Căn Phẳng Tuyệt Đối Tab Tạo Video Đơn",
-    "publishedAt":  "2026-12-14T02:11:09.249Z",
+    "version":  "1.8.5",
+    "buildId":  "20261214-091813",
+    "title":  "Bản vá nóng v1.8.5 — Khôi Phục Kích Thước Đầy Đủ Các Thẻ Video Ở Tab Tạo Video Đơn \u0026 Căn Đều Đáy 2 Cột",
+    "publishedAt":  "2026-12-14T02:18:13.846Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Cố định 100% thanh Menu bên trái và thanh Topbar khi cuộn trang sâu (Kho Video, Hàng Loạt, Tạo Video Đơn...) — chỉ vùng nội dung bên phải cuộn độc lập",
-                      "Thêm nút mũi tên (\u003c / \u003e) trên cạnh phải thanh Menu để thu gọn Menu về dạng Icon siêu gọn giúp mở rộng tối đa không gian làm việc (tự động thu gọn đồng bộ nút Tài khoản góc dưới trái và ghi nhớ trạng thái)",
-                      "Căn chỉnh chuẩn OCD tab Tạo Video Đơn: hai cột Trái và Phải luôn có đáy bằng nhau chính xác từng pixel, hàng nút Tỷ lệ khung hình / Thời lượng / Số lượng thẳng hàng không rớt dòng, và sửa triệt để lỗi ảnh poster vỡ trên thẻ video"
+                      "Sửa lỗi bẹp chiều cao các thẻ video trong lưới Kết Quả Video ở tab Tạo Video Đơn (tách riêng vùng cuộn dọc và lưới Grid để giữ nguyên 100% kích thước chuẩn của từng thẻ video cùng đầy đủ nút bấm bên dưới, trong khi đáy cột trái \u0026 cột phải vẫn bằng nhau tuyệt đối)",
+                      "Cải thiện hiển thị ảnh xem trước video khi thiếu ảnh poster gốc: tự động lấy khung hình đầu tiên của video (#t=0.1) thay vì nền đen trống"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.8.4/MUSE_Patch_v1.8.4.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/877383936",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.8.4",
-    "patchSizeBytes":  6181388
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.8.5/MUSE_Patch_v1.8.5.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/877405653",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.8.5",
+    "patchSizeBytes":  6181361
 }
