@@ -1,19 +1,19 @@
 {
-    "version":  "1.8.6",
-    "buildId":  "20261220-095905",
-    "title":  "Bản cập nhật v1.8.6 — Chặn Triệt Để Lỗi Bắt Nhầm Video Linh Vật Avatar Của Muse.ai Khi Tạo Video Bằng Tài Khoản Đăng Nhập",
-    "publishedAt":  "2026-12-20T02:59:05.412Z",
+    "version":  "1.8.7",
+    "buildId":  "20261220-152000",
+    "title":  "Bản cập nhật v1.8.7 — Thêm Nút Xóa Tất Cả \u0026 Chọn Tất Cả Cho Kho Ảnh Đầu Vào",
+    "publishedAt":  "2026-12-20T08:20:00.747Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Sửa triệt để lỗi bắt nhầm video linh vật Avatar mặc định của Meta Muse (/videos/avatars/hatch_working.mp4, hatch_connecting.mp4, .hatch-muse-charm-media, .landing-rebus-avatar) khi tạo video qua chế độ Tài khoản MUSE đăng nhập",
-                      "Tối ưu thứ tự chờ bong bóng phản hồi mở đầu trong trình điều khiển muse2api để luôn đợi đúng thẻ video/ảnh kết quả thật hoàn tất 100% trước khi tải về",
-                      "Tự động khởi động lại ngầm dịch vụ muse2api (cổng 18610) ngay sau khi cập nhật OTA hoàn tất"
+                      "Thêm nút Xóa tất cả và Chọn tất cả / Bỏ chọn ngay tại thanh công cụ Kho Ảnh Đầu Vào (Tạo Video Hàng Loạt) để xóa toàn bộ ảnh đã tải lên chỉ với 1 chạm",
+                      "Đồng bộ nút Xóa tất cả vào ngăn Chọn từ Kho ảnh ở các tab Tạo Video Đơn, Workflow Studio, Làm Video Nhảy Theo Nhạc và Tổng Quan Hệ Thống",
+                      "Tự động dọn sạch bộ đệm thumbnail của ảnh đã xóa và bảo vệ file ảnh gốc trên ổ đĩa nếu vẫn còn tiến trình đang chờ tạo video trong hàng đợi"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.8.6/MUSE_Patch_v1.8.6.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/908776747",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.8.6",
-    "patchSizeBytes":  6182216
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.8.7/MUSE_Patch_v1.8.7.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/909701609",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.8.7",
+    "patchSizeBytes":  6187899
 }
