@@ -1,19 +1,19 @@
 {
-    "version":  "1.8.8",
-    "buildId":  "20261221-125040",
-    "title":  "Bản cập nhật v1.8.8 — Thêm Tính Năng Motion Control Nhảy Theo Video Mẫu \u0026 Mở Khóa Tạo Video API 30 Giây Nguyên Khối",
-    "publishedAt":  "2026-12-21T05:50:40.032Z",
+    "version":  "1.8.9",
+    "buildId":  "20261221-134434",
+    "title":  "Bản cập nhật v1.8.9 — Mở Đầy Đủ Mốc Thời Lượng 5s • 10s • 15s • 20s • 30s Cho Tất Cả Tính Năng Tạo Video \u0026 Motion Control",
+    "publishedAt":  "2026-12-21T06:44:34.651Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Thêm tab mới Motion Control (Nhảy Video): tải lên 1 Ảnh nhân vật/trang phục + 1 Video mẫu nhảy để AI khóa 100% gương mặt \u0026 bộ đồ từ ảnh gốc và sao chép chuẩn xác chuyển động vũ đạo từ video mẫu",
-                      "Mở khóa khả năng tạo video dài lên tới 30 giây nguyên khối (1 mạch không chia cắt) trên MUSE API, đồng thời hỗ trợ chế độ Đa luồng song song 10s/shot cho video tới 60 giây",
-                      "Tự động nén tối ưu video mẫu chuyển động, tách \u0026 đồng bộ nhạc gốc 192kbps khớp khung hình, và hiển thị khung phát đối chiếu song song Video Mẫu vs Kết Quả"
+                      "Mở rộng đầy đủ 5 mốc thời lượng chuẩn của MUSE (5 giây • 10 giây • 15 giây • 20 giây • 30 giây) vào tất cả tính năng tạo video thường: Tạo Video Đơn, Tạo Video Hàng Loạt, Workflow Node AI, Sửa \u0026 Tạo Lại ở Kho Video và Import Excel",
+                      "Tích hợp tab mới Motion Control (Nhảy Video): sao chép chuyển động nhảy từ video mẫu sang ảnh nhân vật/trang phục (hỗ trợ cả chế độ Nguyên khối 30s API và Đa luồng song song 10s/shot)",
+                      "Đồng bộ đầy đủ luồng xử lý thời lượng 15s/20s/30s trên cả MUSE API Key lẫn MUSE Browser Pool"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.8.8/MUSE_Patch_v1.8.8.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/914247819",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.8.8",
-    "patchSizeBytes":  6249312
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.8.9/MUSE_Patch_v1.8.9.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/914432218",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.8.9",
+    "patchSizeBytes":  6249896
 }
