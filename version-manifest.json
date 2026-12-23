@@ -1,19 +1,19 @@
 {
-    "version":  "1.9.1",
-    "buildId":  "20261222-101640",
-    "title":  "Bản cập nhật v1.9.1 — Kiểm Tra Hạn Mức Thực Đa Tài Khoản MUSE \u0026 Tự Động Xoay Vòng Chống Đứt Tiến Trình Khi Chạm Giới Hạn Video",
-    "publishedAt":  "2026-12-22T03:16:40.492Z",
+    "version":  "1.9.2",
+    "buildId":  "20261223-092139",
+    "title":  "Bản cập nhật v1.9.2 — Nhập Hàng Loạt Tài Khoản Từ File .TXT (EMAIL|PASS|INVITE CODE|COOKIE) \u0026 Tự Động Tách Token Vào Dàn MUSE",
+    "publishedAt":  "2026-12-23T02:21:39.006Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Kiểm tra hạn mức trực tiếp từng tài khoản \u0026 toàn bộ dàn tài khoản MUSE chỉ với 1 nút bấm (đo chính xác % hạn mức tuần còn lại, ngày hồi lượt, gói tài khoản, lượng token dự phòng và tự phát hiện tài khoản hết phiên)",
-                      "Tự động chia đều lượt tạo video luân phiên (Round-Robin) qua tất cả tài khoản đang bật thay vì dồn tải vào 1 tài khoản duy nhất, kèm tùy chọn đặt ngưỡng xoay vòng tự động sau mỗi 5–100 video/ngày/TK",
-                      "Tự động nhận diện mọi thông báo chạm giới hạn tạo video từ Meta Muse và âm thầm chuyển tiếp (failover) ngay tác vụ đang chạy sang tài khoản khỏe mạnh tiếp theo trong dàn mà không báo lỗi hay làm đứt quãng tiến trình"
+                      "Bổ sung nút tải file .TXT và ô dán nhiều dòng tại mục Cookie: Tự động tách chuẩn Token phiên (hatch_sess) và Email từ định dạng EMAIL|PASS|INVITE CODE|COOKIE (hỗ trợ cả Token trần, chuỗi Cookie header, JSON Cookie, Base64 và bảng Excel/TSV)",
+                      "Hiển thị xem trước tức thì danh sách tài khoản \u0026 mã Token đã tách được trước khi nạp, tự động đặt tên gợi nhớ theo Email và cập nhật thông minh nếu tài khoản đã có sẵn trong dàn",
+                      "Tối ưu cơ chế tự khởi động lại sau khi cập nhật OTA để trang giao diện chỉ tự tải lại đúng thời điểm tiến trình mới đã sẵn sàng 100%"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.9.1/MUSE_Patch_v1.9.1.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/919267684",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.9.1",
-    "patchSizeBytes":  6279070
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.9.2/MUSE_Patch_v1.9.2.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/925238632",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.9.2",
+    "patchSizeBytes":  6308455
 }
