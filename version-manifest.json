@@ -1,19 +1,19 @@
 {
-    "version":  "1.9.2",
-    "buildId":  "20261223-092139",
-    "title":  "Bản cập nhật v1.9.2 — Nhập Hàng Loạt Tài Khoản Từ File .TXT (EMAIL|PASS|INVITE CODE|COOKIE) \u0026 Tự Động Tách Token Vào Dàn MUSE",
-    "publishedAt":  "2026-12-23T02:21:39.006Z",
+    "version":  "1.9.3",
+    "buildId":  "20261223-153555",
+    "title":  "Bản cập nhật v1.9.3 — Nâng Cấp Tuyến VPS Chống Quét Mới \u0026 Tự Động Kích Hoạt OTP TempMail.Plus Khi Cookie File .TXT Hết Hạn",
+    "publishedAt":  "2026-12-23T08:35:55.550Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Bổ sung nút tải file .TXT và ô dán nhiều dòng tại mục Cookie: Tự động tách chuẩn Token phiên (hatch_sess) và Email từ định dạng EMAIL|PASS|INVITE CODE|COOKIE (hỗ trợ cả Token trần, chuỗi Cookie header, JSON Cookie, Base64 và bảng Excel/TSV)",
-                      "Hiển thị xem trước tức thì danh sách tài khoản \u0026 mã Token đã tách được trước khi nạp, tự động đặt tên gợi nhớ theo Email và cập nhật thông minh nếu tài khoản đã có sẵn trong dàn",
-                      "Tối ưu cơ chế tự khởi động lại sau khi cập nhật OTA để trang giao diện chỉ tự tải lại đúng thời điểm tiến trình mới đã sẵn sàng 100%"
+                      "Nâng cấp tuyến VPS Canada chống quét bọc ngầm thế hệ mới (tốc độ kết nối HTTPS muse.ai ổn định, mượt trên cả 10 Luồng / Tài khoản)",
+                      "Kiểm tra tự động trạng thái sống/chết của Cookie khi nhập file .TXT (EMAIL|PASS|INVITE CODE|COOKIE): Nếu Cookie còn sống sẽ nạp ngay trong 0.5s; nếu Cookie bên bán đã hết hạn (401), hệ thống tự động đăng nhập lại và tự gọi hộp thư TempMail.Plus (@merepost.com, @mailto.plus, @fexpost.com...) lấy mã OTP 6 số kích hoạt phiên sống mới hàng loạt",
+                      "Bổ sung nút 1 chạm \u0027Tự OTP làm mới\u0027 ngay trên bảng Dàn Tài Khoản để tự động làm mới toàn bộ các tài khoản đuôi TempMail.Plus bị hết phiên mà không cần mở web copy mã thủ công"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.9.2/MUSE_Patch_v1.9.2.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/925238632",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.9.2",
-    "patchSizeBytes":  6308455
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.9.3/MUSE_Patch_v1.9.3.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/926800794",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.9.3",
+    "patchSizeBytes":  6316400
 }
