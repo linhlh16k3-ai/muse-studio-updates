@@ -1,19 +1,19 @@
 {
-    "version":  "1.9.4",
-    "buildId":  "20261224-091050",
-    "title":  "Bản cập nhật v1.9.4 — Hỗ Trợ Đầy Đủ API Key mk_... Từ Server Xoay Vòng Đa Tài Khoản (muse2api) Trên Mọi Tính Năng",
-    "publishedAt":  "2026-12-24T02:10:50.994Z",
+    "version":  "1.9.5",
+    "buildId":  "20261224-093240",
+    "title":  "Bản cập nhật v1.9.5 — Kết Nối 1 Chạm API Key mk_... (Tự Nhận Diện Ví VNĐ, Giới Hạn Luồng \u0026 Chống Lỗi 429)",
+    "publishedAt":  "2026-12-24T02:32:40.164Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Hỗ trợ đầy đủ mã khóa API mk_... / m2a-... mua từ các Server xoay vòng nhiều tài khoản Muse (hỗ trợ cả địa chỉ https://ten-mien.com, http://IP:Port và dán nhanh định dạng URL | mk_...)",
-                      "Tự động nhận diện giao thức /v1/models, đồng bộ chuẩn payload Video (image + images + seconds), Ảnh AI bất đồng bộ (/v1/images/generations), Trợ lý AI Chat (muse-chat) và tự chuyển tiếp link tải media nội bộ qua IP công khai của Server",
-                      "Giữ nguyên 100% tương thích song song cho khóa sk-muse-... mặc định và dàn tài khoản đăng nhập trực tiếp 10 Luồng / Tài khoản"
+                      "Kết nối 1 chạm cho mã khóa mk_... (đã bọc ngầm sẵn cổng API mặc định — chỉ cần dán thẳng mk_... và bấm Kết nối, không cần điền link Server)",
+                      "Hiển thị trực tiếp Số dư Ví VNĐ (20.000đ...), số lượng Video 5s/10s ước tính còn tạo được và tự động điều phối chuẩn số luồng đồng thời (max_concurrency) của từng Key kèm tự động xếp hàng thử lại khi đầy luồng (HTTP 429)",
+                      "Đồng bộ chuẩn 100% giao thức Muse Video 2.0 (4–30s, đa ảnh + nhạc + video) và Muse Image 2.0 (/v1/images/tasks) trên tất cả tính năng (Video Đơn, Hàng Loạt, Nhảy Theo Nhạc, Motion Control, Workflow)"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.9.4/MUSE_Patch_v1.9.4.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/931767205",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.9.4",
-    "patchSizeBytes":  6323042
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.9.5/MUSE_Patch_v1.9.5.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/931860801",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.9.5",
+    "patchSizeBytes":  6327502
 }
