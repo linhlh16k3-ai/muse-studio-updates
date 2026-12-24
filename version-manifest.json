@@ -1,19 +1,19 @@
 {
-    "version":  "1.9.7",
-    "buildId":  "20261224-102118",
-    "title":  "Bản cập nhật v1.9.7 — Tải Lên Video Mẫu \u0026 Ảnh 4K Full Chất Lượng Gốc 1080p/30FPS \u0026 Mở Rộng Khung Xem Trước Motion Control",
-    "publishedAt":  "2026-12-24T03:21:18.603Z",
+    "version":  "1.9.8",
+    "buildId":  "20261224-104614",
+    "title":  "Bản cập nhật v1.9.8 — Tải Xuống Tất Cả Video, Cổng Agent Control API Điều Khiển App \u0026 Chuẩn Hóa Đầu Ra 720p • 24FPS",
+    "publishedAt":  "2026-12-24T03:46:14.854Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Nâng cấp tải lên Video mẫu Motion Control chuẩn Full Chất Lượng Gốc: Giữ nguyên 100% file MP4 gốc không nén lại khi chạy nguyên khối, và giữ nguyên chuẩn Full HD 1080p (1080x1920) • 24–30 FPS sắc nét khi cắt đoạn (thay cho mức nén 480p • 15 FPS cũ)",
-                      "Nâng cấp độ nét Ảnh nhân vật / sản phẩm 4K tải lên (giữ nguyên file gốc dưới 1.65 MB và nâng chuẩn Full HD/2K 1920px sắc nét cho ảnh lớn) kèm yêu cầu xuất Video 1080p trên khóa mk_...",
-                      "Mở rộng lớn cả 2 khung Preview Ảnh Nhân Vật và Video Mẫu Nhảy trong tab Motion Control kèm chế độ Phóng to xem toàn màn hình cực rõ"
+                      "Thêm nút 1 chạm \u0027Tải xuống tất cả (.ZIP)\u0027 (và \u0027Tải đã chọn\u0027) ngay trên thanh kết quả của Motion Control, Tạo Video Đơn, Nhảy Theo Nhạc và Kho Video",
+                      "Thiết lập Cổng Điều Khiển AI Agent API (nút \u0027Agent API • Tải tất cả\u0027 trên thanh trên cùng + /api/agent + X-Muse-Agent-Key) để Antigravity và các AI Agent tự động điều khiển toàn bộ tính năng của App",
+                      "Đồng bộ và chuẩn hóa toàn bộ video đầu ra về đúng chuẩn 720p • 24FPS (720x1280 / 1280x720 • 24fps) trong khi vẫn giữ nguyên Full Chất Lượng Gốc cho ảnh 4K \u0026 video mẫu tải lên"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.9.7/MUSE_Patch_v1.9.7.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/932061279",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.9.7",
-    "patchSizeBytes":  6332009
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.9.8/MUSE_Patch_v1.9.8.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/932156879",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.9.8",
+    "patchSizeBytes":  6380477
 }
