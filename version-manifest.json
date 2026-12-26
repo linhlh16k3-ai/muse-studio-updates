@@ -1,19 +1,19 @@
 {
-    "version":  "1.9.8",
-    "buildId":  "20261224-104614",
-    "title":  "Bản cập nhật v1.9.8 — Tải Xuống Tất Cả Video, Cổng Agent Control API Điều Khiển App \u0026 Chuẩn Hóa Đầu Ra 720p • 24FPS",
-    "publishedAt":  "2026-12-24T03:46:14.854Z",
+    "version":  "1.9.9",
+    "buildId":  "20261226-121619",
+    "title":  "Bản cập nhật v1.9.9 — Sửa Triệt Để Lỗi WSS Connection Reset (os error 104) \u0026 Tự Động Xếp Hàng 1 Luồng Cho Key sk-muse",
+    "publishedAt":  "2026-12-26T05:16:19.992Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Thêm nút 1 chạm \u0027Tải xuống tất cả (.ZIP)\u0027 (và \u0027Tải đã chọn\u0027) ngay trên thanh kết quả của Motion Control, Tạo Video Đơn, Nhảy Theo Nhạc và Kho Video",
-                      "Thiết lập Cổng Điều Khiển AI Agent API (nút \u0027Agent API • Tải tất cả\u0027 trên thanh trên cùng + /api/agent + X-Muse-Agent-Key) để Antigravity và các AI Agent tự động điều khiển toàn bộ tính năng của App",
-                      "Đồng bộ và chuẩn hóa toàn bộ video đầu ra về đúng chuẩn 720p • 24FPS (720x1280 / 1280x720 • 24fps) trong khi vẫn giữ nguyên Full Chất Lượng Gốc cho ảnh 4K \u0026 video mẫu tải lên"
+                      "Sửa triệt để lỗi \u0027WSS error: WSS send failed: IO error: Connection reset by peer (os error 104)\u0027 khi dùng key sk-muse-... với video mẫu nặng (VD: template.mp4 35 MB): tự động tối ưu gói truyền WSS 720p • 24FPS nằm gọn dưới trần 16 MB của WebSocket kèm bộ nhớ đệm tức thì cho lô nhiều mã váy",
+                      "Tự động nhận diện và xếp hàng tuần tự 1 luồng đồng thời cho key sk-muse-... (không còn báo lỗi \u0027Giới hạn tối đa 1 luồng đồng thời cho mỗi API Key\u0027 khi bấm chạy nhiều video liên tiếp)",
+                      "Tự động khôi phục \u0026 gửi lại thông minh khi máy chủ gặp lỗi WebSocket tạm thời (GET /thread/new, Proxy Read Timeout, 502/504) trong khi vẫn giữ nguyên truyền Full HD trên cổng key mk_..."
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.9.8/MUSE_Patch_v1.9.8.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/932156879",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.9.8",
-    "patchSizeBytes":  6380477
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.9.9/MUSE_Patch_v1.9.9.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/944607342",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.9.9",
+    "patchSizeBytes":  6386955
 }
