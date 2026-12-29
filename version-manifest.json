@@ -1,19 +1,20 @@
 {
-    "version":  "1.9.9",
-    "buildId":  "20261226-121619",
-    "title":  "Bản cập nhật v1.9.9 — Sửa Triệt Để Lỗi WSS Connection Reset (os error 104) \u0026 Tự Động Xếp Hàng 1 Luồng Cho Key sk-muse",
-    "publishedAt":  "2026-12-26T05:16:19.992Z",
+    "version":  "2.0.0",
+    "buildId":  "20261229-142001",
+    "title":  "Bản cập nhật lớn v2.0.0 — Dàn Đa API Key Chạy Song Song Cộng Dồn Luồng \u0026 Tự Động Nhảy Key Khi Hết Tiền / Lỗi Server",
+    "publishedAt":  "2026-12-29T07:20:01.161Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Sửa triệt để lỗi \u0027WSS error: WSS send failed: IO error: Connection reset by peer (os error 104)\u0027 khi dùng key sk-muse-... với video mẫu nặng (VD: template.mp4 35 MB): tự động tối ưu gói truyền WSS 720p • 24FPS nằm gọn dưới trần 16 MB của WebSocket kèm bộ nhớ đệm tức thì cho lô nhiều mã váy",
-                      "Tự động nhận diện và xếp hàng tuần tự 1 luồng đồng thời cho key sk-muse-... (không còn báo lỗi \u0027Giới hạn tối đa 1 luồng đồng thời cho mỗi API Key\u0027 khi bấm chạy nhiều video liên tiếp)",
-                      "Tự động khôi phục \u0026 gửi lại thông minh khi máy chủ gặp lỗi WebSocket tạm thời (GET /thread/new, Proxy Read Timeout, 502/504) trong khi vẫn giữ nguyên truyền Full HD trên cổng key mk_..."
+                      "Hỗ trợ nhập hàng loạt nhiều API Key cùng lúc (dán nhiều dòng hoặc tải tệp .txt) và trộn chung cả key sk-muse-... lẫn mk_... trong cùng một dàn chạy song song",
+                      "Bộ điều phối Đa Key Cộng Dồn Luồng (Least-Loaded + Round-Robin): tự động chia tải đều sang tất cả Key rảnh để cộng dồn công suất thực tế (VD: 5 key sk-muse 1 luồng = 5 video song song; 3 key mk_ 5 luồng + 4 key sk-muse = 19 video chạy đồng thời) kèm định tuyến dính đúng Key cho từng tác vụ",
+                      "Tự động dự phòng 0 gián đoạn (Zero-Drop Failover): khi một Key hết số dư (HTTP 402) hoặc máy chủ của Key đó gặp sự cố Cloudflare Tunnel / 502 / 530 / WSS, hệ thống tự cho Key đó tạm nghỉ 60 giây và chuyển ngay tác vụ sang Key khỏe còn lại mà không làm lỗi thẻ video",
+                      "Bảng quản lý Dàn API Key mới trên thanh tiêu đề \u0026 cửa sổ Kết nối: theo dõi số dư tổng + từng Key, chỉnh số luồng riêng từng Key, bật/tắt từng Key và dọn nhanh Key hết hạn 1 chạm"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v1.9.9/MUSE_Patch_v1.9.9.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/944607342",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v1.9.9",
-    "patchSizeBytes":  6386955
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v2.0.0/MUSE_Patch_v2.0.0.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/963508354",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v2.0.0",
+    "patchSizeBytes":  6415635
 }
