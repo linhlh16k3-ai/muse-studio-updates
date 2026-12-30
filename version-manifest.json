@@ -1,20 +1,19 @@
 {
-    "version":  "2.0.1",
-    "buildId":  "20261230-095125",
-    "title":  "Bản cập nhật v2.0.1 — Tối Ưu Triệt Để Chống Phân Bố Trùng Key (0 Lỗi 429 Chờ Đợi) \u0026 Chia Đều Đa Luồng Ảnh/Video",
-    "publishedAt":  "2026-12-30T02:51:25.469Z",
+    "version":  "2.0.2",
+    "buildId":  "20261230-112320",
+    "title":  "Bản cập nhật v2.0.2 — Xếp Hàng Chờ Tuần Tự Thông Minh Cho Key 1 Luồng (Xong Cái Này Đến Cái Kia, 0 Báo Đỏ)",
+    "publishedAt":  "2026-12-30T04:23:20.694Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Triệt tiêu hoàn toàn tình trạng phân bố trùng luồng gây chờ đợi trên dàn nhiều Key: tự động nhận diện chuẩn 1 luồng/key cho sk-muse-... và 5 luồng/key cho mk_... ngay ở chế độ Tự động, ưu tiên Key trống 0 luồng trước rồi mới chia theo tỷ lệ tải còn dư",
-                      "Chống kẹt lặp chọn lại Key đang bận ngầm trên Server (HTTP 429): gắn khóa bận tạm thời theo từng Key để nhảy tức thì (0ms) sang Key rảnh tiếp theo thay vì thử lại trùng vào Key vừa báo bận",
-                      "Cấp phát slot đồng bộ (Atomic Reservation) cho cả Tạo Ảnh AI \u0026 AI Chat/Vision trong Workflow để nhiều node chạy cùng 1 mili-giây luôn rải đều sang các Key khác nhau, không dồn trùng vào Key số 1",
-                      "Tự động nhận diện các Sub-Key mk_... dùng chung cùng một ví mẹ để không đếm trùng số dư/luồng, đồng thời tự động mở số luồng Tab Hàng Loạt khớp đúng tổng công suất dàn Key"
+                      "Chuẩn hóa chế độ 1 luồng cho người dùng chỉ nhập 1 Key sk-muse-...: tự động nhận diện chuẩn 1 luồng ngay từ đầu để không bao giờ bắn dồn hàng chục lệnh gây lỗi đỏ 429 / 502",
+                      "Xếp hàng chờ tuần tự thông minh ở Làm Video Hàng Loạt (kể cả khi người dùng gõ tay Số luồng cao hơn công suất Key): chỉ đúng 1 thẻ đang chạy ở trạng thái Đang tạo, toàn bộ các thẻ còn lại nằm gọn ở Chờ đến lượt (Pending) theo đúng thứ tự từ trên xuống dưới, xong cái trước mới tự chạy cái sau",
+                      "Cấp vé xếp hàng FIFO nghiêm ngặt (1 ➔ 2 ➔ 3...) cho mọi tab khác (bấm tạo liên tiếp ở Video Đơn, Motion Control, Nhảy Theo Nhạc, và cả Tạo Ảnh AI trong Workflow) để chạy nối đuôi mượt mà 0 thẻ báo đỏ"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v2.0.1/MUSE_Patch_v2.0.1.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/968989730",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v2.0.1",
-    "patchSizeBytes":  6418550
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v2.0.2/MUSE_Patch_v2.0.2.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/969366941",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v2.0.2",
+    "patchSizeBytes":  6419768
 }
