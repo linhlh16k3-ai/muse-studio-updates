@@ -1,20 +1,20 @@
 {
-    "version":  "2.0.0",
-    "buildId":  "20261229-142001",
-    "title":  "Bản cập nhật lớn v2.0.0 — Dàn Đa API Key Chạy Song Song Cộng Dồn Luồng \u0026 Tự Động Nhảy Key Khi Hết Tiền / Lỗi Server",
-    "publishedAt":  "2026-12-29T07:20:01.161Z",
+    "version":  "2.0.1",
+    "buildId":  "20261230-095125",
+    "title":  "Bản cập nhật v2.0.1 — Tối Ưu Triệt Để Chống Phân Bố Trùng Key (0 Lỗi 429 Chờ Đợi) \u0026 Chia Đều Đa Luồng Ảnh/Video",
+    "publishedAt":  "2026-12-30T02:51:25.469Z",
     "author":  "Admin HL",
     "githubRepo":  "linhlh16k3-ai/muse-studio-updates",
     "githubBranch":  "main",
     "changelog":  [
-                      "Hỗ trợ nhập hàng loạt nhiều API Key cùng lúc (dán nhiều dòng hoặc tải tệp .txt) và trộn chung cả key sk-muse-... lẫn mk_... trong cùng một dàn chạy song song",
-                      "Bộ điều phối Đa Key Cộng Dồn Luồng (Least-Loaded + Round-Robin): tự động chia tải đều sang tất cả Key rảnh để cộng dồn công suất thực tế (VD: 5 key sk-muse 1 luồng = 5 video song song; 3 key mk_ 5 luồng + 4 key sk-muse = 19 video chạy đồng thời) kèm định tuyến dính đúng Key cho từng tác vụ",
-                      "Tự động dự phòng 0 gián đoạn (Zero-Drop Failover): khi một Key hết số dư (HTTP 402) hoặc máy chủ của Key đó gặp sự cố Cloudflare Tunnel / 502 / 530 / WSS, hệ thống tự cho Key đó tạm nghỉ 60 giây và chuyển ngay tác vụ sang Key khỏe còn lại mà không làm lỗi thẻ video",
-                      "Bảng quản lý Dàn API Key mới trên thanh tiêu đề \u0026 cửa sổ Kết nối: theo dõi số dư tổng + từng Key, chỉnh số luồng riêng từng Key, bật/tắt từng Key và dọn nhanh Key hết hạn 1 chạm"
+                      "Triệt tiêu hoàn toàn tình trạng phân bố trùng luồng gây chờ đợi trên dàn nhiều Key: tự động nhận diện chuẩn 1 luồng/key cho sk-muse-... và 5 luồng/key cho mk_... ngay ở chế độ Tự động, ưu tiên Key trống 0 luồng trước rồi mới chia theo tỷ lệ tải còn dư",
+                      "Chống kẹt lặp chọn lại Key đang bận ngầm trên Server (HTTP 429): gắn khóa bận tạm thời theo từng Key để nhảy tức thì (0ms) sang Key rảnh tiếp theo thay vì thử lại trùng vào Key vừa báo bận",
+                      "Cấp phát slot đồng bộ (Atomic Reservation) cho cả Tạo Ảnh AI \u0026 AI Chat/Vision trong Workflow để nhiều node chạy cùng 1 mili-giây luôn rải đều sang các Key khác nhau, không dồn trùng vào Key số 1",
+                      "Tự động nhận diện các Sub-Key mk_... dùng chung cùng một ví mẹ để không đếm trùng số dư/luồng, đồng thời tự động mở số luồng Tab Hàng Loạt khớp đúng tổng công suất dàn Key"
                   ],
     "includePrompts":  true,
-    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v2.0.0/MUSE_Patch_v2.0.0.zip",
-    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/963508354",
-    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v2.0.0",
-    "patchSizeBytes":  6415635
+    "patchDownloadUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/download/v2.0.1/MUSE_Patch_v2.0.1.zip",
+    "releaseAssetApiUrl":  "https://api.github.com/repos/linhlh16k3-ai/muse-studio-updates/releases/assets/968989730",
+    "releaseHtmlUrl":  "https://github.com/linhlh16k3-ai/muse-studio-updates/releases/tag/v2.0.1",
+    "patchSizeBytes":  6418550
 }
